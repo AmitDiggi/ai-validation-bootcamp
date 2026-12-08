@@ -29,10 +29,10 @@ def test_generate_response(mock_post):
     mock_post.assert_called_once()
     args, kwargs = mock_post.call_args
 
-    # TODO 1: Assert response text (or parsed JSON response)
-    assert result == "Python is a programming language."
-    # Note: If your AIClient returns the full JSON dict instead of result["response"], use:
-    # assert result == {"model": "llama3", "response": "Python is a programming language."}
+    assert result == {
+        "model": "llama3",
+        "response": "Python is a programming language.",
+    }
 
     # TODO 2: Assert POST URL
     url = args[0] if args else kwargs.get("url")
