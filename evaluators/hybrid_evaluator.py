@@ -13,8 +13,8 @@ if __package__:
     from .evaluation_report import evaluate_keyword_coverage
     from .semantic_evaluator import SemanticEvaluator
 else:
-    from evaluation_report import evaluate_keyword_coverage
-    from semantic_evaluator import SemanticEvaluator
+    from evaluators.evaluation_report import evaluate_keyword_coverage
+    from evaluators.semantic_evaluator import SemanticEvaluator
 
 
 class HybridEvaluator:
