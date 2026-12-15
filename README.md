@@ -29,8 +29,9 @@ embedding-based and hybrid evaluation.
 
 ## Setup
 
-Use Python 3.9 or later. From the repository root, create and activate a virtual
-environment, then install the project’s runtime and test dependencies:
+Use Python 3.9 or later. CI currently tests Python 3.9 and 3.12. From the
+repository root, create and activate a virtual environment, then install the
+project’s runtime and test dependencies:
 
 ```bash
 python3 -m venv .venv
